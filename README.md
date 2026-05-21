@@ -1,2 +1,0 @@
-# PipeCalc
-PRIVACY POLICY

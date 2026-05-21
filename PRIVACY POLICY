@@ -1,0 +1,61 @@
+# PipeCalc
+PRIVACY POLICY
+PRIVACY POLICY
+Last updated: May 21, 2026
+
+This Privacy Policy describes how PipeCalc ("we", "our", or "the App") handles information when you use our mobile application.
+
+1. INFORMATION WE DO NOT COLLECT
+
+PipeCalc does not collect, store, or transmit any personal information, usage data, or device identifiers. The App:
+
+- Does NOT require user registration or login
+- Does NOT collect your name, email address, phone number, or location
+- Does NOT track your browsing activity or usage patterns
+- Does NOT use analytics services, crash reporting tools, or third-party SDKs
+- Does NOT display advertisements
+- Does NOT access your contacts, photos, files, or device sensors
+- Does NOT make network requests to external servers
+
+2. LOCAL DATA STORAGE
+
+The App stores the following data exclusively on your device using IndexedDB (a browser-based local database):
+
+- Pipe fitting specifications and dimensions (pre-loaded reference data)
+- User preferences (e.g., unit system: Metric or Imperial)
+- Calculation history (if you use the History feature)
+
+All of this data remains solely on your device. It is never transmitted to us or any third party. You can clear this data at any time by clearing the App's local storage in your device settings or reinstalling the App.
+
+3. INTERNET PERMISSION
+
+The App declares the INTERNET permission in its Android manifest. This permission is required by the underlying Capacitor framework for the App's WebView to function correctly. The App itself does not initiate any network connections or transmit any data over the internet. No data leaves your device.
+
+4. THIRD-PARTY SERVICES
+
+PipeCalc does not integrate any third-party services, SDKs, libraries, or APIs that collect or process user data. The App uses only:
+
+- Apache Cordova / Capacitor – the cross-platform framework used to build the App (no data collection)
+- idb – an open-source IndexedDB wrapper for local storage (no data transmission)
+
+5. CHILDREN'S PRIVACY
+
+PipeCalc is not directed at children under the age of 13. We do not collect any personal information from any user, including children.
+
+6. DATA SECURITY
+
+Since all data is stored locally on your device and never transmitted, there is no risk of data interception during transmission. The App does not have access to external storage or system areas beyond its own sandboxed local database.
+
+7. CHANGES TO THIS PRIVACY POLICY
+
+We may update this Privacy Policy from time to time. Any changes will be posted within the App or at the distribution page. Continued use of the App after changes constitutes acceptance of the updated policy.
+
+8. CONTACT US
+
+If you have any questions about this Privacy Policy, please contact us at:
+
+Email: ivanng611@gmail.com
+
+9. GOVERNING LAW
+
+This Privacy Policy shall be governed by and construed in accordance with the laws.
